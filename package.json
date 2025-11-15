@@ -1,0 +1,28 @@
+{
+  "name": "pet-clinic-lead-finder",
+  "version": "1.0.0",
+  "description": "Automated lead generation tool to find newly opened pet clinics and veterinary practices using Google Places API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "find-leads": "node src/index.js",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "keywords": [
+    "lead-generation",
+    "google-places",
+    "pet-clinic",
+    "veterinary",
+    "business-development",
+    "sales-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
